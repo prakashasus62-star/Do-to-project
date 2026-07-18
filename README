@@ -1,0 +1,57 @@
+1.MERN Todo Application
+project implementaion process
+1.This is a simple Todo Application developed using the MERN stack. The application allows users to create, view, update, mark tasks as completed, and delete tasks. The backend provides REST APIs using Express.js, and the frontend is built with React.
+
+2.This project was created to practice CRUD operations, React components, API integration, and RESTful architecture.
+2.Features
+Add a new task
+1.View all tasks
+2.Mark tasks as Completed or Pending
+3.Delete a task
+4.REST API implementation
+5.Simple and responsive user interfac
+Technologies Used
+Frontend
+1.React.js
+2.Vite
+3.Axios
+4.CSS
+
+Backend
+1.Node.js
+2.Express.js
+3.CORS
+
+API Endpoints
+GET
+POST
+PUT
+PATCH
+DELETE
+
+Installation
+cd backend
+npm install
+npm run dev
+
+local host
+http://localhost:5000
+Frontend
+cd frontend
+npm install
+npm install axios
+npm run dev
+
+front local host
+http://localhost:5173
+
+How It Works
+
+1. The user enters a task title and description.
+2. The frontend sends the request to the backend using Axios.
+3. The backend processes the request and stores the task in memory.
+4. The updated task list is returned to the frontend.
+5. The frontend displays the latest tasks in a table.
+
+p.prakash
+Sri shanmugha college of Engineering and Technology.
